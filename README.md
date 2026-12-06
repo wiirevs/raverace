@@ -23,6 +23,8 @@ No room on the card? The game's folder can go on a USB drive instead, as `usb1:/
 
 If any ROM files are missing or wrong, the game says so when it starts.
 
+On a PAL Wii set to 50 Hz, the game asks at each launch whether to switch to 60 Hz, which is recommended because the game runs at 60. To stop the question, set the Wii to 60 Hz (EuRGB60) in its settings.
+
 ## Controls
 
 Hold the Wii Remote sideways and tilt it to steer (or use the D-pad's up and down): 1 or A accelerates, 2 brakes, the D-pad's right and left shift up and down, B changes the view, and - or + adds a coin. A Classic Controller steers with the stick: R accelerates and L brakes (both analog), A and B also accelerate and brake, X or ZR shifts up, Y or ZL shifts down, ZL and ZR together are the clutch, the D-pad's up changes the view, and - or + adds a coin. A GameCube controller steers with the stick: R accelerates and L brakes (both analog), A and B also accelerate and brake, Y shifts up, X shifts down, Z is the clutch, the D-pad's up changes the view, and Start or the D-pad's left adds a coin. Only the controller you last used plays. HOME (Z+Start on the GameCube controller) opens the menu: controls and buttons, tilt steering, rumble, widescreen, picture width (Full for flat screens, CRT to keep the sides on a CRT), the rear-view mirror, sound, free play, the solo and time trial play times, each class's laps, and reset.
