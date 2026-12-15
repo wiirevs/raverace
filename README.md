@@ -31,6 +31,10 @@ Hold the Wii Remote sideways and tilt it to steer (or use the D-pad's up and dow
 
 Free play is on: step on the gas to start. The game's records are saved, and the controller rumbles when you hit a wall, in skids, at the countdown and the start, and when time runs out.
 
+## Don't redistribute or repackage
+
+Only download WiiRevs releases from this repo's [Releases](../../releases/latest) page or via the [WiiRevs Pit Lane](https://github.com/wiirevs/pitlane) app. The files can't be redistributed or repackaged, so don't share copies, put them in other packs, collections or channel/forwarder injects, or modify the release. We can only help with official releases installed as described above, and a copy from elsewhere may be an old release whose bugs are fixed in the latest release.
+
 ## Feedback
 
 Found a problem or have a question? Use [Issues](../../issues) or [Discussions](../../discussions).
